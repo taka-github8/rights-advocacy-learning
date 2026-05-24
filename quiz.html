@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>毎日クイズ | 権利擁護 学習ポータル</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">権利擁護 学習ポータル</a>
+    <nav class="nav" aria-label="主要ページ">
+      <a href="./index.html">基本情報</a>
+      <a href="./quiz.html" aria-current="page">毎日クイズ</a>
+      <a href="./glossary.html">用語集</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-band compact">
+      <div>
+        <p class="eyebrow">Daily Quiz</p>
+        <h1>今日の3問</h1>
+        <p class="lead">選択式・短答式・事例判断式を混ぜて出題します。毎日17時に新しいセットへ切り替わります。</p>
+      </div>
+      <div class="daily-box">
+        <span>更新時刻</span>
+        <strong>17:00 JST</strong>
+        <small id="quiz-date">読み込み中</small>
+      </div>
+    </section>
+
+    <section class="section">
+      <div id="quiz-root" class="quiz-root" aria-live="polite"></div>
+      <div class="button-row">
+        <button class="button primary" id="grade-button" type="button">採点する</button>
+        <button class="button" id="reset-button" type="button">回答をリセット</button>
+        <a class="button" href="./glossary.html">用語集を見る</a>
+      </div>
+      <div id="quiz-result" class="result-panel" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>間違えた用語は自動で用語集へ保存されます</span>
+    <span>保存先はこのブラウザ内です</span>
+  </footer>
+
+  <script src="./assets/quiz-data.js"></script>
+  <script src="./assets/quiz.js"></script>
+</body>
+</html>
